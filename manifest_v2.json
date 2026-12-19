@@ -1,0 +1,83 @@
+{
+  "item": {
+    "id": "cc.kealnb.worldhistory",
+    "restype": "quick_app",
+    "name": "世界历史册",
+    "description": "世界历史册｜在腕上，按年份查阅世界历史\n\n《世界历史册》是一款为小米穿戴设备设计的离线历史查询应用\n收录公元前 1000 年至公元后 2025 年间的 3,000+ 条历史事件\n全面覆盖小初高教材所有历史事件\n\n选择「公元前」或「公元后」\n输入年份即可查看该年已收录的事件、发生时间和简要介绍\n查询结果按国家分组，以浅色卡片区分\n\n涉及多个国家或具有全球影响的事件单独汇总 方便对照同一年世界各地发生了什么 \n无需联网 抬腕即可查询",
+    "preview": [
+      "media/15112.png",
+      "media/15108.png",
+      "media/15110.png",
+      "media/15107.png",
+      "media/15111.png"
+    ],
+    "icon": "media/15116.png",
+    "cover": "media/15113.png",
+    "author": [
+      {
+        "name": "Keal",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "获取激活码",
+      "url": "https://kealnb.cc",
+      "icon": "link-simple"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.6",
+      "file_name": "downloads/世界历史册-方屏款.rpk",
+      "versionCode": 7
+    },
+    "xmrw5xring": {
+      "version": "1.0.6",
+      "file_name": "downloads/世界历史册-方屏款.rpk",
+      "versionCode": 7
+    },
+    "xmrw6": {
+      "version": "1.0.6",
+      "file_name": "downloads/世界历史册-方屏款.rpk",
+      "versionCode": 7
+    },
+    "xmb10p": {
+      "version": "1.0.6",
+      "file_name": "downloads/世界历史册-方屏款.rpk",
+      "versionCode": 7
+    },
+    "xmb9p": {
+      "version": "1.0.6",
+      "file_name": "downloads/世界历史册-方屏款.rpk",
+      "versionCode": 7
+    },
+    "xmb10": {
+      "version": "1.0.6",
+      "file_name": "downloads/世界历史册-胶囊屏款.rpk",
+      "versionCode": 7
+    },
+    "xmb10nfc": {
+      "version": "1.0.6",
+      "file_name": "downloads/世界历史册-胶囊屏款.rpk",
+      "versionCode": 7
+    },
+    "xmb11": {
+      "version": "1.0.6",
+      "file_name": "downloads/世界历史册-胶囊屏款.rpk",
+      "versionCode": 7
+    },
+    "xmb11nfc": {
+      "version": "1.0.6",
+      "file_name": "downloads/世界历史册-胶囊屏款.rpk",
+      "versionCode": 7
+    },
+    "xmb9": {
+      "version": "1.0.6",
+      "file_name": "downloads/世界历史册-胶囊屏款.rpk",
+      "versionCode": 7
+    }
+  },
+  "ext": {}
+}
